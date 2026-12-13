@@ -1,0 +1,2 @@
+#pragma once
+#define VICEBENCH_VERSION_STRING "@PROJECT_VERSION@"
