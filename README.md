@@ -64,7 +64,7 @@ of the launched exe.
 
 ## Building
 
-Visual Studio 2026 (MSVC, C++20) and CMake 3.21 or later:
+Visual Studio 2026 (MSVC, C++20) and CMake 3.20 or later:
 
 ```
 cmake -S . -B build -G "Visual Studio 18 2026" -A x64
